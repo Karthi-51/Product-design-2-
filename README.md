@@ -3,8 +3,7 @@
 AIM : TO DESIGN THE PRODUCT DESIGN IN 3D ENVIRONMENT
 
 Circuit diagram 
-<img width="1195" height="627" alt="image" src="https://github.com/user-attachments/assets/713da841-9ed0-4d9b-b3df-6a32121fb852" />
-
+<img width="531" height="376" alt="image" src="https://github.com/user-attachments/assets/738cff98-c989-4c73-beb3-e23c712c3f6c" /> <br>
 
 Procedure 
 Open CATIA 3DEXPERIENCE and select the Part Design application.
