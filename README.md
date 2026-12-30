@@ -3,7 +3,38 @@
 AIM : TO DESIGN THE PRODUCT DESIGN IN 3D ENVIRONMENT
 
 Circuit diagram 
+<img width="1195" height="627" alt="image" src="https://github.com/user-attachments/assets/713da841-9ed0-4d9b-b3df-6a32121fb852" />
+
 
 Procedure 
+Open CATIA 3DEXPERIENCE and select the Part Design application.
+
+Create a new part and select the XY plane to start the sketch.
+
+Draw the main front profile of the component using the given dimensions (140 mm × 60 mm).
+
+Create the upper circular portion with an outer radius of 35 mm and an inner hole of 40 mm diameter.
+
+Use the Pad command to create the main body with the required thickness of 30 mm.
+
+Create two circular holes of 10 mm diameter on the front base portion using the Pocket command.
+
+Draw two rectangular profiles at the bottom portion according to the given dimensions.
+
+Use the Pad command to create the two projecting support arms.
+
+Create circular holes of 10 mm diameter at the ends of both projecting arms using the Pocket command.
+
+Apply the required inclined shapes to the projecting arms according to the side view.
+
+Maintain the specified dimensions and spacing as shown in the engineering drawing.
+
+Check all dimensions and save the completed 3D model.
+
+output
+<img width="1731" height="909" alt="image" src="https://github.com/user-attachments/assets/4f0ed4ac-6cfd-48ff-9820-41496437faa0" />
+
 
 Result
+Thus, the given mechanical component was successfully modelled in CATIA 3DEXPERIENCE using Sketcher, Pad and Pocket commands according to the given engineering drawing.
+
